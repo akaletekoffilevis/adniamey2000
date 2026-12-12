@@ -97,3 +97,7 @@ src/components/      Composants (header, footer, formulaires…)
 src/lib/             i18n, mail, versets, prisma, paramètres
 src/generated/prisma Client Prisma généré
 ```
+
+## Licence
+
+DistribuÃ© sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
